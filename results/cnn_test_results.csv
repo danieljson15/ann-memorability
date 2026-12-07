@@ -1,0 +1,2 @@
+model,spearman,mse
+cnn_adam_early_wide,0.4629126250392052,0.01187542871185971
