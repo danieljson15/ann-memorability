@@ -27,11 +27,11 @@ The `blog_figures/` folder contains the 11 analytical figures for the blog, in o
 
 | Figure | Notebook and code block | How it was created |
 | --- | --- | --- |
-| [01_lamem_examples.png](blog_figures/01_lamem_examples.png) | [cnn_from_scratch.ipynb](cnn_from_scratch.ipynb), cell 16 (`images, scores = next(iter(train_ds))`) | Displays five training images with their human memorability scores. |
-| [02_training_distribution.png](blog_figures/02_training_distribution.png) | [cnn_from_scratch.ipynb](cnn_from_scratch.ipynb), cell 9 (`plt.hist(train_df.score, bins=25, ...)`) | Histogram of the training set's memorability scores. |
+| [01_lamem_examples.png](blog_figures/01_lamem_examples.png) | [cnn_from_scratch.ipynb](training/cnn_from_scratch.ipynb), cell 16 (`images, scores = next(iter(train_ds))`) | Displays five training images with their human memorability scores. |
+| [02_training_distribution.png](blog_figures/02_training_distribution.png) | [cnn_from_scratch.ipynb](training/cnn_from_scratch.ipynb), cell 9 (`plt.hist(train_df.score, bins=25, ...)`) | Histogram of the training set's memorability scores. |
 | [03_baselines.png](blog_figures/03_baselines.png) | [blog_figures.ipynb](blog_figures.ipynb), search for `baselines.png` | Compares the test Spearman correlations of the traditional machine learning baseline models using results from `results/results_table.csv`. |
-| [04_cnn_validation.png](blog_figures/04_cnn_validation.png) | [cnn_from_scratch.ipynb](cnn_from_scratch.ipynb), search for `cnn_results.plot(...)` | Horizontal bar chart comparing scratch CNN validation Spearman scores. |
-| [05_densenet_validation.png](blog_figures/05_densenet_validation.png) | [densenet_training.ipynb](densenet_training.ipynb), search for `densenet_results.plot(...)` | Horizontal bar chart comparing frozen DenseNet validation Spearman scores. |
+| [04_cnn_validation.png](blog_figures/04_cnn_validation.png) | [cnn_from_scratch.ipynb](training/cnn_from_scratch.ipynb), search for `cnn_results.plot(...)` | Horizontal bar chart comparing scratch CNN validation Spearman scores. |
+| [05_densenet_validation.png](blog_figures/05_densenet_validation.png) | [densenet_training.ipynb](training/densenet_training.ipynb), search for `densenet_results.plot(...)` | Horizontal bar chart comparing frozen DenseNet validation Spearman scores. |
 | [06_densenet_test.png](blog_figures/06_densenet_test.png) | [blog_figures.ipynb](blog_figures.ipynb), search for `plt.savefig(FIG_DIR + '/densenet_test.png', dpi=200)` | Bar chart of recorded test Spearman scores for six randomly initialized, pretrained and fine-tuned DenseNet configurations. |
 | [07_personal_categories.png](blog_figures/07_personal_categories.png) | [cph_photo_scores.ipynb](cph_photo_scores.ipynb), search for `cph_by_category.png` | Predicted memorability of the 90 photographs, grouped by category, with category averages. |
 | [08_personal_top_bottom.png](blog_figures/08_personal_top_bottom.png) | [cph_photo_scores.ipynb](cph_photo_scores.ipynb), search for `cph_top_bottom.png` | Five highest and five lowest predicted memorability photographs using pretrained DenseNet. |
