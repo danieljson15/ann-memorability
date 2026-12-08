@@ -20,7 +20,14 @@ We use [LaMem (Large-scale Imagery Memorability)] (https://opendatalab.com/OpenD
 
 ## Running the Notebooks
 
-All experiments were done on google collab/drive
+All experiments were done on google Colab/Drive, so trying to run the notebooks in a different environment may cause some errors. 
+
+However, to make our experiments accessible without requiring extensive retraining, we provide selected trained model checkpoints in the models/ directory.
+The saved checkpoints can be loaded using tf.keras.models.load_model()
+
+The results/ directory contains the culmination of our recorded training histories, validation scores, test predictions and feature interpretation results.
+
+(for matthias) If there are any additional checkpoints or configurations that are of interest, please let us know 
 
 ## Blog figures
 The `blog_figures/` folder contains the 11 analytical figures for the blog, in order of appearance. To reproduce a figure, open the linked notebook, run the required setup and preceding cells, and locate the code block indicated next to the figure name (or do a command-f search for the code listed). Cell numbers count all cells (including Markdown cells), starting at 1. 
